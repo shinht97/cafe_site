@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>카페 소로 | 망원동 로스터리 카페</title>
+<meta name="description" content="망원동 작은 골목의 카페 소로. 직접 로스팅한 원두와 매일 굽는 디저트로 하루의 쉼표를 만듭니다.">
+<meta name="theme-color" content="#20241a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="카페 소로">
+<meta property="og:title" content="카페 소로 | 망원동 로스터리 카페">
+<meta property="og:description" content="직접 로스팅한 원두와 매일 굽는 디저트로 하루의 쉼표를 만듭니다.">
+<meta property="og:locale" content="ko_KR">
+<!-- 배포 도메인 확정 후 추가 필요:
+     <link rel="canonical" href="https://실제도메인/">
+     <meta property="og:url" content="https://실제도메인/">
+     <meta property="og:image" content="https://실제도메인/assets/images/og.jpg"> -->
+<style>
+:root{--accent:#4a5c3a;--ink:#1f2119;--canvas:#f6f4ec;--dark:#20241a;--muted:#8c8a7e;--on-dark-muted:#c9c7ba}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:var(--ink);background:var(--canvas);-webkit-font-smoothing:antialiased}
+section[id],footer[id]{scroll-margin-top:56px}
+a{color:var(--accent)}
+a:hover{color:#374a2b}
+h1,h2,h3{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-weight:600;letter-spacing:-0.01em}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.pill{display:inline-flex;align-items:center;padding:13px 30px;border-radius:999px;background:var(--accent);color:#fff;font-size:15px;font-weight:500;text-decoration:none;transition:transform .15s ease,background .15s ease}
+.pill:hover{background:#3d4c30;color:#fff}
+.pill:active{transform:scale(.96)}
+.pill-outline{display:inline-flex;align-items:center;padding:12px 29px;border-radius:999px;border:1px solid currentColor;color:inherit;font-size:15px;font-weight:500;text-decoration:none;transition:opacity .15s ease}
+.pill-outline:hover{opacity:.7}
+nav{position:sticky;top:0;z-index:10;background:var(--dark);color:#fff;height:56px;display:flex;align-items:center;justify-content:space-between;padding:0 40px}
+.brand{font-style:italic;font-size:20px;letter-spacing:.02em}
+.navlinks{display:flex;gap:32px;font-size:14px;color:var(--on-dark-muted)}
+.navlinks a{color:var(--on-dark-muted);text-decoration:none}
+.navlinks a:hover{color:#fff}
+.tile{padding:100px 40px}
+.stack{max-width:640px;margin:0 auto;text-align:center;display:flex;flex-direction:column;align-items:center;gap:22px}
+.hero-img{width:100%;max-width:920px;height:480px;margin:0 auto;border-radius:4px;overflow:hidden;box-shadow:3px 5px 30px rgba(0,0,0,.18)}
+.eyebrow{font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.h-hero{font-size:52px;line-height:1.1}
+.h-tile{font-size:36px;line-height:1.15}
+.lead{font-size:19px;line-height:1.6;color:#4a463d;max-width:520px}
+.dark{background:var(--dark);color:#fff}
+.dark .lead{color:var(--on-dark-muted)}
+.split{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.split .imgwrap{width:100%;height:420px;border-radius:4px;overflow:hidden}
+.split .txt{display:flex;flex-direction:column;gap:20px;align-items:flex-start;text-align:left}
+.menu-grid{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.menu-card{background:#fff;border:1px solid #e5e0d3;border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:14px}
+.menu-card .imgwrap{width:100%;height:200px;border-radius:8px;overflow:hidden}
+.menu-card h3{font-size:21px;font-weight:600}
+.menu-card p{font-size:14px;color:var(--muted);line-height:1.5}
+.menu-card .price{font-size:15px;color:var(--accent);font-weight:600;margin-top:auto}
+.gallery{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.gallery .imgwrap{width:100%;height:220px;border-radius:4px;overflow:hidden}
+.gallery .imgwrap:nth-child(1){grid-column:span 2;grid-row:span 2;height:100%}
+.imgph{width:100%;height:100%;display:flex;align-items:center;justify-content:center;text-align:center;padding:12px;background:#e8e4d8;border:1px dashed #c4bfae;color:#8c8a7e;font-size:13px;letter-spacing:.02em}
+.dark .imgph{background:#2a2f22;border-color:#454b39;color:#8f9382}
+footer{background:var(--canvas);border-top:1px solid #e5e0d3;padding:64px 40px;text-align:center;display:flex;flex-direction:column;gap:12px;align-items:center}
+footer .brand{color:var(--ink);font-style:italic;font-size:22px}
+footer p{font-size:14px;color:var(--muted);line-height:1.7}
+@media(max-width:800px){nav{padding:0 20px}.navlinks{gap:18px;font-size:13px}.tile{padding:64px 20px}.split{grid-template-columns:1fr;gap:36px}.split .imgwrap{height:300px}.hero-img{height:300px}.menu-grid{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr)}.gallery .imgwrap:nth-child(1){grid-column:span 2;height:220px}.h-hero{font-size:36px}.h-tile{font-size:28px}.lead{font-size:17px}footer{padding:48px 20px}}
+</style>
+</head>
+<body>
+
+<nav aria-label="주요 메뉴">
+  <div class="brand">카페 소로</div>
+  <div class="navlinks">
+    <a href="#about">이야기</a>
+    <a href="#menu">메뉴</a>
+    <a href="#gallery">공간</a>
+    <a href="#visit">오시는 길</a>
+  </div>
+</nav>
+
+<section class="tile">
+  <div class="stack">
+    <div class="eyebrow">망원동, 작은 골목 카페</div>
+    <h1 class="h-hero">느리게 걷다,<br>소로에서 쉬어가요</h1>
+    <p class="lead">직접 로스팅한 원두와 매일 굽는 디저트로 하루의 쉼표를 만듭니다.</p>
+    <a class="pill" href="#visit">오시는 길 보기</a>
+    <!-- 사진 교체: 아래 div를 <img src="assets/images/hero.jpg" alt="카페 소로 외관">로 바꾸세요 -->
+    <div class="hero-img"><div class="imgph">카페 외관 사진</div></div>
+  </div>
+</section>
+
+<section class="tile dark" id="about">
+  <div class="split">
+    <!-- 사진 교체: <img src="assets/images/about.jpg" alt="카페 소로 바 내부"> -->
+    <div class="imgwrap"><div class="imgph">바 내부 사진</div></div>
+    <div class="txt">
+      <div class="eyebrow">우리의 이야기</div>
+      <h2 class="h-tile">한 잔에 담긴<br>정성과 시간</h2>
+      <p class="lead">소로는 2019년, 좋은 원두를 나누고 싶은 마음에서 시작했습니다. 매주 직접 로스팅하고, 계절마다 바뀌는 원두로 신선한 한 잔을 내립니다.</p>
+      <a class="pill-outline" href="#menu">메뉴 둘러보기</a>
+    </div>
+  </div>
+</section>
+
+<section class="tile" id="menu">
+  <div class="stack" style="margin-bottom:56px">
+    <div class="eyebrow">메뉴</div>
+    <h2 class="h-tile">시그니처</h2>
+  </div>
+  <div class="menu-grid">
+    <div class="menu-card">
+      <!-- 사진 교체: <img src="assets/images/menu-1.jpg" alt="소로 블렌드 드립 커피"> -->
+      <div class="imgwrap"><div class="imgph">드립 커피 사진</div></div>
+      <h3>소로 블렌드</h3>
+      <p>과테말라와 에티오피아 원두를 섞어 만든 하우스 블렌드. 산미와 단맛의 균형.</p>
+      <div class="price">6,000원</div>
+    </div>
+    <div class="menu-card">
+      <!-- 사진 교체: <img src="assets/images/menu-2.jpg" alt="오트 라떼"> -->
+      <div class="imgwrap"><div class="imgph">라떼 사진</div></div>
+      <h3>오트 라떼</h3>
+      <p>고소한 오트밀크와 에스프레소가 만나 부드럽게 넘어가는 한 잔.</p>
+      <div class="price">6,500원</div>
+    </div>
+    <div class="menu-card">
+      <!-- 사진 교체: <img src="assets/images/menu-3.jpg" alt="바스크 치즈케이크"> -->
+      <div class="imgwrap"><div class="imgph">디저트 사진</div></div>
+      <h3>바스크 치즈케이크</h3>
+      <p>매일 아침 직접 굽는 진한 바스크 스타일 치즈케이크.</p>
+      <div class="price">7,000원</div>
+    </div>
+  </div>
+</section>
+
+<section class="tile dark" id="gallery">
+  <div class="stack" style="margin-bottom:56px">
+    <div class="eyebrow">공간</div>
+    <h2 class="h-tile">소로의 풍경</h2>
+  </div>
+  <!-- 사진 교체: 각 div를 <img src="assets/images/g1.jpg" alt="공간 사진">로 -->
+  <div class="gallery">
+    <div class="imgwrap"><div class="imgph">공간 사진 1</div></div>
+    <div class="imgwrap"><div class="imgph">공간 사진 2</div></div>
+    <div class="imgwrap"><div class="imgph">공간 사진 3</div></div>
+    <div class="imgwrap"><div class="imgph">공간 사진 4</div></div>
+    <div class="imgwrap"><div class="imgph">공간 사진 5</div></div>
+  </div>
+</section>
+
+<footer id="visit">
+  <div class="brand">카페 소로</div>
+  <p>서울 마포구 망원동 123-4<br>매일 10:00 – 21:00 (수요일 휴무)<br><a href="tel:0212345678">02-1234-5678</a></p>
+</footer>
+
+</body>
+</html>
